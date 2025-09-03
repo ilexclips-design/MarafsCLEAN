@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marafs Laundry Service</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:"Segoe UI",sans-serif;}
+    body {background:#f5f7fa; color:#333; line-height:1.6;}
+    a {text-decoration:none;}
+
+    /* Navbar */
+    nav {
+      position:fixed; top:0; left:0; width:100%;
+      background:rgba(0,0,0,0.6); padding:15px 30px;
+      display:flex; justify-content:space-between; align-items:center;
+      z-index:1000;
+    }
+    nav h1 {color:#fff; font-size:1.3rem;}
+    nav ul {list-style:none; display:flex; gap:20px;}
+    nav ul li a {color:white; font-weight:500; transition:color 0.3s;}
+    nav ul li a:hover {color:#ffcc00;}
+
+    /* Hero */
+    header {
+      height:100vh;
+      background:url('https://images.unsplash.com/photo-1595433707802-56e7a4b2d0f3?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      text-align:center; color:white; padding:0 20px;
+    }
+    header h2 {font-size:3rem; margin-bottom:15px; text-shadow:2px 2px 4px #000;}
+    header p {font-size:1.2rem; margin-bottom:20px;}
+    .cta-btn {
+      background:#ffcc00; color:#333; padding:12px 30px;
+      border-radius:30px; font-weight:bold; transition:0.3s;
+    }
+    .cta-btn:hover {background:#ffdb4d;}
+
+    /* Sections */
+    section {padding:80px 20px; max-width:1100px; margin:auto;}
+    section h2 {text-align:center; margin-bottom:40px; font-size:2rem; color:#0066cc;}
+
+    /* About */
+    .about {display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center;}
+    .about img {width:100%; border-radius:15px;}
+    .about p {font-size:1.1rem;}
+
+    /* Services */
+    .services {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .service-card {
+      background:white; padding:25px; border-radius:15px;
+      text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.1);
+      transition:transform 0.3s;
+    }
+    .service-card:hover {transform:translateY(-5px);}
+    .service-card img {width:60px; margin-bottom:15px;}
+    .service-card h3 {margin-bottom:10px; color:#0066cc;}
+
+    /* Prices */
+    .prices {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .card {
+      background:white; padding:25px; border-radius:15px; text-align:center;
+      box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    }
+    .card h3 {margin-bottom:10px; color:#333;}
+    .card p {font-size:1.3rem; font-weight:bold; color:#0066cc;}
+
+    /* Contact */
+    .contact {text-align:center;}
+    .contact a {
+      display:inline-block; margin:10px; padding:12px 25px;
+      border-radius:30px; font-weight:bold; color:white;
+    }
+    .call {background:#0066cc;}
+    .whatsapp {background:#25D366;}
+
+    /* Footer */
+    footer {background:#0066cc; color:white; text-align:center; padding:20px; margin-top:40px;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Marafs Laundry</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#prices">Prices</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home">
+    <h2>Fresh. Clean. Pressed to Perfection.</h2>
+    <p>Professional laundry & ironing service in Nigeria</p>
+    <a href="#contact" class="cta-btn">Book Now</a>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9gWcVm3Zl8_m3UVksH4YQsLv0sT6MoDJoZA&s" alt="Laundry">
+      <p>
+        At <strong>Marafs Laundry Service</strong>, our mission is simple: to keep you looking sharp and confident.
+        We provide reliable, fast, and affordable laundry and ironing services. Whether it’s your daily wear or special outfits,
+        we treat every cloth with the utmost care.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDRLRCfkr045xTQN3eeLN4NYgApaNaogfGoA&s" alt="Laundry">
+        <h3>Washing</h3>
+        <p>Careful washing for all fabric types with quality detergents.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://img.icons8.com/fluency/96/iron.png" alt="Ironing">
+        <h3>Ironing</h3>
+        <p>Perfectly pressed clothes that keep you looking neat.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGKc4BSAIZWTc038aPcqiYM9gu6SAno2hGGA&s" alt="Dry Cleaning">
+        <h3>Dry Cleaning</h3>
+        <p>Special treatment for delicate fabrics and suits.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prices -->
+  <section id="prices">
+    <h2>Our Prices</h2>
+    <div class="prices">
+      <div class="card">
+        <h3>Suit (per set)</h3>
+        <p>₦2000</p>
+      </div>
+      <div class="card">
+        <h3>T-shirt</h3>
+        <p>₦500</p>
+      </div>
+      <div class="card">
+        <h3>Kaftan</h3>
+        <p>₦1000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p>📞 Phone: +2349165675540</p>
+      <a href="tel:+2349165675540" class="call">Call Us</a>
+      <a href="https://wa.me/2349165675540" class="whatsapp">WhatsApp Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Marafs Laundry Service | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
